@@ -1,0 +1,16 @@
+# Shared dependencies for the CNN and DAE experiments.
+#
+# PyTorch (torch, torchvision) is NOT listed here: install the CPU-only build
+# first, from the PyTorch index, so pip does not pull the much larger CUDA build:
+#
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#
+# Then install the rest:
+#
+#   pip install -r requirements.txt
+
+numpy
+matplotlib
+scikit-learn
+idx2numpy
+umap-learn
